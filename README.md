@@ -1,5 +1,9 @@
 # DS201 – Lab 5: Transformer Encoder cho Phân loại và Gán nhãn chuỗi
 
+Họ và tên: Đặng Nguyễn Tú Trinh 
+MSSV: 24521858 
+Lớp: DS201.R11.1 
+
 ## 1. Giới thiệu
 
 Repository này chứa bài thực hành Lab 5 của học phần **DS201 – Deep Learning trong Khoa học Dữ liệu**. Nội dung tập trung vào việc xây dựng và huấn luyện mô hình **Transformer Encoder** cho hai bài toán xử lý ngôn ngữ tự nhiên:
